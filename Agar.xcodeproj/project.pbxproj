@@ -430,7 +430,7 @@
 				INFOPLIST_KEY_CFBundleDisplayName = Pieter;
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
-				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Agar need access of your bluetooth to use the app";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Agar uses Bluetooth to connect to your Agar handheld scanner and receive its sensor readings. For example, when you scan a chicken, the scanner sends the sensor level to this iPad so Agar can show whether it is fresh (BAGUS) or not fresh (RUSAK).";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -472,7 +472,7 @@
 				INFOPLIST_KEY_CFBundleDisplayName = Pieter;
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
-				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Agar need access of your bluetooth to use the app";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Agar uses Bluetooth to connect to your Agar handheld scanner and receive its sensor readings. For example, when you scan a chicken, the scanner sends the sensor level to this iPad so Agar can show whether it is fresh (BAGUS) or not fresh (RUSAK).";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
